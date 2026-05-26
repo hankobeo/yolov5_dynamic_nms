@@ -1,0 +1,11 @@
+# Build output
+build/
+
+
+# Model files (large binary)
+models/*.om
+models/*.onnx
+
+# IDE
+.vscode/
+.idea/
